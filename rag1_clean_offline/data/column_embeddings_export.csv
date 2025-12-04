@@ -1,0 +1,7 @@
+table_schema,table_name,column_name,column_description,embedding
+bakehouse,media_customer_reviews,review,"**Column Name:** review  
+**Table Name:** media_customer_reviews  
+
+**Description:**  
+The 'review' column contains text data representing customer evaluations and feedback about various media products, such as movies, music, and books. Each entry captures the reviewer’s personal experience, opinions, and insights, ranging from detailed critiques to brief comments. The content can vary widely in length and sentiment, providing valuable qualitative data for understanding consumer preferences and trends. This column is essential for analysis related to customer satisfaction, product quality, and market insights.","[ 0.0147654   0.06602377  0.00243413 ... -0.02158739  0.00663509
+ -0.02411059]"
